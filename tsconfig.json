@@ -1,0 +1,51 @@
+{
+  "compilerOptions": {
+    // === 编译目标配置 ===
+    "target": "esnext",
+    // 编译后的 JavaScript 版本（ES2020 支持现代浏览器）
+    "useDefineForClassFields": true,
+    // 使用 ECMAScript 标准的类字段行为
+    "module": "ESNext",
+    // 使用最新的 ES 模块系统
+    "lib": ["ES2020", "DOM", "DOM.Iterable"],
+    // 可用的库类型定义（ES2020 API + 浏览器 DOM API）
+    "skipLibCheck": true,
+    // 跳过 .d.ts 文件的类型检查（加快编译速度）
+
+    // === 模块解析配置 ===
+    "moduleResolution": "bundler",
+    // 使用打包工具的模块解析策略（Vite/Rollup）
+    "allowImportingTsExtensions": true,
+    // 允许导入 .ts 文件时带扩展名
+    "resolveJsonModule": true,
+    // 允许导入 JSON 文件
+    "isolatedModules": true,
+    // 确保每个文件都可以独立编译（Vite 要求）
+    "noEmit": true,
+    // 不生成编译后的文件（由 Vite 处理）
+    "jsx": "preserve",
+    // 保留 JSX 语法不转换（由 Vite 处理）
+
+    // === 类型检查配置 ===
+    "strict": true,
+    // 开启所有严格类型检查选项
+    "noUnusedLocals": true,
+    // 检查未使用的局部变量
+    "noUnusedParameters": true,
+    // 检查未使用的函数参数
+    "noFallthroughCasesInSwitch": true,
+    // 检查 switch 语句的 fallthrough 情况
+
+    // === 路径映射配置 ===
+    "baseUrl": ".",
+    "paths": {
+      "@/utils": ["./packages/utils/index.ts"]
+    }
+  },
+  // 包含的文件范围
+  "include": ["packages/**/*"],
+
+  // 排除的文件范围
+  "exclude": ["node_modules", "**/dist"]
+  // 排除依赖和构建产物
+}
