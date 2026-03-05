@@ -2,6 +2,9 @@
   "name": "monorepo",
   "version": "1.0.0",
   "description": "monorepo project",
+  "keywords": [],
+  "license": "ISC",
+  "author": "",
   "main": "index.js",
   "scripts": {
     "lint": "oxlint",
@@ -12,15 +15,9 @@
     "build:vue": "turbo run build --filter=vue-project",
     "build:utils": "turbo run build --filter=@monorepo/utils",
     "build:utils:watch": "turbo run build:watch --filter=@monorepo/utils",
-    "commit": "czg"
+    "commit": "czg",
+    "prepare": "simple-git-hooks"
   },
-  "commitizen": {
-    "path": "node_modules/cz-git"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "packageManager": "pnpm@10.22.0",
   "devDependencies": {
     "@commitlint/cli": "^20.4.3",
     "@commitlint/config-conventional": "^20.4.3",
@@ -42,5 +39,9 @@
       "oxlint --fix",
       "oxfmt"
     ]
+  },
+  "packageManager": "pnpm@10.22.0",
+  "commitizen": {
+    "path": "node_modules/cz-git"
   }
 }
