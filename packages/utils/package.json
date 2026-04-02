@@ -2,16 +2,25 @@
   "name": "@monorepo/utils",
   "version": "1.0.0",
   "description": "",
+  "keywords": [],
+  "license": "ISC",
+  "author": "",
+  "type": "module",
   "main": "index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
   "scripts": {
     "build:watch": "tsdown --watch",
     "build": "tsdown"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "packageManager": "pnpm@10.22.0",
   "devDependencies": {
     "tsdown": "^0.20.3"
-  }
+  },
+  "packageManager": "pnpm@10.22.0"
 }
