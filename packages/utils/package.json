@@ -17,7 +17,8 @@
   },
   "scripts": {
     "build:watch": "tsdown --watch",
-    "build": "tsdown"
+    "build:deps": "tsdown",
+    "dev": "tsdown --watch"
   },
   "devDependencies": {
     "tsdown": "^0.20.3"

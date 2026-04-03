@@ -1,20 +1,21 @@
 {
   "$schema": "https://turborepo.dev/schema.json",
+  "ui": "tui",
   "tasks": {
-    "build": {
-      "outputs": ["dist/**"]
-    },
-    // 处理
-    "build:watch": {
-      "cache": false, //
-      "persistent": true //持久型
-    },
     "check-types": {
       "dependsOn": ["^check-types"]
     },
+    "build:deps": {
+      "outputs": ["dist/**"]
+    },
+    "build": {
+      "outputs": ["dist/**"],
+      "dependsOn": ["^build:deps"]
+    },
     "dev": {
       "persistent": true,
-      "cache": false
+      "cache": false,
+      "dependsOn": ["^build:deps"]
     }
   }
 }
